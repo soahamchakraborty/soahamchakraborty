@@ -22,7 +22,6 @@ Now I'm heading toward deeptech, where software meets silicon, and I want to bui
 
 ### 🔭 Right now
 - 🎨 Running **Sparkl**, a design studio for brands
-- ⚡ Building an **ML inference engine from scratch for microcontrollers**
 - 🎓 Studying Electronics & Communication Engineering
 
 ### 🛠️ Toolbox
@@ -33,14 +32,8 @@ Now I'm heading toward deeptech, where software meets silicon, and I want to bui
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-### 📊 GitHub stats
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=soahamchakraborty&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soahamchakraborty&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ### 🌐 Find me
 <p align="center">
   <a href="https://soahamchakraborty.github.io"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <a href="https://www.instagram.com/soaham11"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.instagram.com/soaham11"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
