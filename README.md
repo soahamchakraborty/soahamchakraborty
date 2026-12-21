@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="assets/banner.svg" alt="Soaham: silicon, software, design. An animated 4x4 systolic array." width="100%">
+<img src="banner.svg" alt="Soaham: silicon, software, design. An animated 4x4 systolic array." width="100%">
  
 # hi, i’m Soaham
  
