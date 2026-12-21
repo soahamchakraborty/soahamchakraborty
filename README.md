@@ -10,7 +10,7 @@
  
 ## 01 · about me
  
-I’m an ECE student at BNM Institute of Technology, Bengaluru, originally from Durgapur. I’ve been building in tech since I was about 11, mostly self-taught, across backend, design, games and embedded systems.
+I’m an ECE student in Bengaluru. I’ve been building in tech since I was about 11, mostly self-taught, across backend, design, games and embedded systems.
  
 I also founded **Sparkl**, a design studio. Long term, I want to build deeptech that lasts.
  
