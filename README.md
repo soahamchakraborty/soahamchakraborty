@@ -16,12 +16,7 @@ I also founded **Sparkl**, a design studio. Long term, I want to build deeptech 
  
 ## 02 · on the workbench
  
-| project | what it is |
-| --- | --- |
-| **TinyNPU** | An open-source, configurable edge-AI accelerator in SystemVerilog, built around a 4×4 systolic array |
-| **ML inference engine** | A from-scratch inference engine for microcontrollers |
-| **Minute** | Open-source contribution: backend authentication |
-| **Sparkl** | My design studio |
+
  
 ## 03 · toolbox
  
